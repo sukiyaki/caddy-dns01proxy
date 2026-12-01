@@ -229,7 +229,7 @@ func (h *Handler) handleDNSRequest(
 			libdns.TXT{
 				Name: libdns.RelativeName(reqBody.ChallengeFQDN, zone),
 				TTL:  ttl,
-				Text: `"` + reqBody.Value + `"`,
+				Text: reqBody.Value,
 			},
 		}
 
